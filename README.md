@@ -6,7 +6,7 @@
 [![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-5.7-0EBEED?logo=unrealengine&logoColor=white)](https://www.unrealengine.com/)
 [![Version](https://img.shields.io/badge/Version-0.4.0-orange)]()
 [![Stage](https://img.shields.io/badge/Stage-alpha-orange)]()
-[![Build](https://img.shields.io/badge/Build-133-blue)]()
+[![Build](https://img.shields.io/badge/Build-134-blue)]()
 [![C++](https://img.shields.io/badge/C++-17-00599C?logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 <!-- BADGES_END -->
 
@@ -17,8 +17,8 @@
 |----------|-------|
 | **Version** | `0.4.0` |
 | **Stage** | `alpha` |
-| **Build** | `133` |
-| **Full Version** | `v0.4.0-alpha+build.133` |
+| **Build** | `134` |
+| **Full Version** | `v0.4.0-alpha+build.134` |
 
 ### Development Progress
 
@@ -29,7 +29,7 @@ Core features complete, testing in progress
 | Breaking Changes | 0 |
 | New Features | 17 |
 | Bug Fixes | 4 |
-| Other Changes | 99 |
+| Other Changes | 100 |
 
 <!-- VERSION_END -->
 
@@ -59,7 +59,7 @@ custom attributes (Health, Stamina, Mana), character mechanics, and modular arch
 | Total Lines | 3,406 |
 | Code Lines | 3,169 |
 | Comment Lines | 237 |
-| Total Commits | 120 |
+| Total Commits | 121 |
 | Contributors | 3 |
 
 <!-- STATS_END -->
@@ -276,6 +276,7 @@ Source/
 <!-- COMMITS_START -->
 ## Recent Changes
 
+- [`f8c6164`](https://github.com/Raio-Core/DarkAge/commit/f8c61647920138eb40962a6cdab97c1a7255f84f) docs: auto-update README [skip ci] (2026-11-22)
 - [`915a636`](https://github.com/Raio-Core/DarkAge/commit/915a6367340d1d80feb3e1cc00aebb65df17f683) docs: auto-update README [skip ci] (2026-11-15)
 - [`dff25dd`](https://github.com/Raio-Core/DarkAge/commit/dff25dd081221ef7c8eebfec27cc379478a30036) docs: auto-update README [skip ci] (2026-11-08)
 - [`6693d59`](https://github.com/Raio-Core/DarkAge/commit/6693d5949f7d849a348b53acc4a0c78039c74976) docs: auto-update README [skip ci] (2026-11-01)
@@ -285,7 +286,6 @@ Source/
 - [`0281ee6`](https://github.com/Raio-Core/DarkAge/commit/0281ee6f9ba3e05912db871372bfea526bf96c8e) docs: auto-update README [skip ci] (2026-10-04)
 - [`5f2a111`](https://github.com/Raio-Core/DarkAge/commit/5f2a111f7e85cf3059cbb095055f59f9b19aa8b9) docs: auto-update README [skip ci] (2026-09-27)
 - [`65515fe`](https://github.com/Raio-Core/DarkAge/commit/65515fea9a51be4a2de9256090491a0bd351a970) docs: auto-update README [skip ci] (2026-09-20)
-- [`3a849a6`](https://github.com/Raio-Core/DarkAge/commit/3a849a6886bfbecb1f6465f9e852878a9d9fddff) docs: auto-update README [skip ci] (2026-09-13)
 
 <!-- COMMITS_END -->
 
@@ -293,7 +293,7 @@ Source/
 ## Contributors
 
 - **Raio-Core** (63 commits)
-- **github-actions[bot]** (55 commits)
+- **github-actions[bot]** (56 commits)
 - **Raioix** (2 commits)
 
 <!-- CONTRIBUTORS_END -->
@@ -302,7 +302,7 @@ Source/
 
 <p align="center">
   <i>Copyright 2026 RaioCore and Raioix. All Rights Reserved.</i><br><br>
-  <i>Last updated: 2026-11-22 03:40:19 UTC</i><br>
+  <i>Last updated: 2026-11-29 04:07:14 UTC</i><br>
   <i>This README is automatically generated from project files and git history.</i><br>
   <i>Version follows semantic versioning based on conventional commits.</i>
 </p>
